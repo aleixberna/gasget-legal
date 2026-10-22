@@ -5,7 +5,7 @@ title: Política de privadesa de GasGet
 
 # Política de privadesa de GasGet
 
-**Versió vigent: 2 de setembre de 2026**
+**Versió vigent: 22 d'octubre de 2026**
 
 [Català](#català) · [Castellano](#castellano) · [English](#english)
 
@@ -47,6 +47,11 @@ funció corresponent:
 - **Dades tècniques de xarxa.** Els proveïdors consultats poden rebre dades
   tècniques inevitables, com l'adreça IP, la data, l'hora, el tipus de
   dispositiu o la petició realitzada, d'acord amb les seves pròpies polítiques.
+- **Verificació d'integritat.** Firebase App Check i Google Play Integrity
+  processen material de certificació de l'app o del dispositiu i testimonis
+  temporals per comprovar que les peticions a Firebase provenen d'una còpia
+  legítima de GasGet. Aquesta comprovació és automàtica, s'utilitza només per
+  seguretat i prevenció de l'abús, i no s'empra per a publicitat ni perfils.
 
 GasGet no accedeix als contactes, SMS, telèfon, càmera, micròfon, fitxers
 personals ni llista general d'aplicacions instal·lades. Tampoc utilitza
@@ -72,7 +77,8 @@ Segons la funció utilitzada, GasGet es comunica amb:
 
 - El servei públic de preus de carburants del Ministeri per a la Transició
   Ecològica i el Repte Demogràfic, per baixar dades oficials públiques.
-- Google Firebase/Cloud Firestore, per consultar l'històric de preus.
+- Google Firebase/Cloud Firestore i Google Play Integrity, per consultar
+  l'històric de preus i protegir el backend amb verificació d'integritat.
 - El proveïdor de geocodificació d'Android, quan s'introdueix una ubicació.
 - OpenStreetMap Foundation, per descarregar les tessel·les del mapa.
 - Google Maps, només quan l'usuari decideix obrir externament una ruta.
@@ -89,12 +95,16 @@ condicions i polítiques vigents.
   esborra les dades de GasGet o desinstal·la l'aplicació.
 - Preferències, favorits i cerques recents es conserven al dispositiu fins que
   l'usuari els elimina.
-- La memòria cau es pot substituir automàticament i també es pot eliminar.
+- Les memòries cau de preus i tessel·les del mapa es poden substituir o purgar
+  automàticament i també es poden eliminar.
+- Firebase indica que App Check no conserva el material de certificació. Els
+  testimonis tenen una validesa limitada i GasGet no en conserva un historial
+  propi.
 - Els proveïdors poden conservar registres tècnics durant els terminis que
   estableixen a les seves polítiques.
 
 L'opció **Ajustos > Esborra totes les dades de GasGet** elimina preferències,
-cerques, favorits, descomptes, alertes i memòria cau, i cancel·la la tasca
+cerques, favorits, descomptes, alertes i memòries cau —inclosa la del mapa—, i cancel·la la tasca
 periòdica de l'alerta. També es poden esborrar les dades des dels ajustos
 d'Android o desinstal·lant l'app.
 
@@ -158,6 +168,11 @@ comportamiento.
 - **Caché:** copia temporal de datos públicos de gasolineras.
 - **Datos técnicos:** los proveedores pueden recibir IP, fecha, hora, tipo de
   dispositivo y datos de la solicitud conforme a sus políticas.
+- **Verificación de integridad:** Firebase App Check y Google Play Integrity
+  procesan material de certificación de la aplicación o del dispositivo y
+  tokens temporales para comprobar que las solicitudes a Firebase proceden de
+  una copia legítima de GasGet. Se utiliza únicamente para seguridad y
+  prevención de abusos, no para publicidad ni perfiles.
 
 GasGet no accede a contactos, SMS, teléfono, cámara, micrófono, archivos
 personales ni al inventario general de aplicaciones, y no usa el identificador
@@ -176,7 +191,7 @@ pueden retirarse desde Android.
 
 GasGet puede comunicarse con el servicio público de precios del Ministerio
 para la Transición Ecológica y el Reto Demográfico; Google Firebase/Cloud
-Firestore; el proveedor de geocodificación de Android; OpenStreetMap
+Firestore y Google Play Integrity; el proveedor de geocodificación de Android; OpenStreetMap
 Foundation; y Google Maps cuando el usuario abre voluntariamente una ruta.
 
 No se venden datos, no se ceden con fines publicitarios y no se crean perfiles
@@ -185,10 +200,12 @@ Económico Europeo con los mecanismos descritos en sus políticas vigentes.
 
 ### 5. Conservación, eliminación y seguridad
 
-Las coordenadas normales no se guardan como última búsqueda. Las alertas,
+Las coordenadas normales no se guardan como última búsqueda. App Check no
+conserva el material de certificación y GasGet no mantiene un historial propio
+de sus tokens temporales. Las alertas,
 preferencias, favoritos y búsquedas permanecen en el dispositivo hasta que el
 usuario los elimina. **Ajustes > Borrar todos los datos de GasGet** elimina los
-datos locales, la caché y la alerta, y cancela su tarea periódica. También se
+datos locales, las cachés —incluida la del mapa— y la alerta, y cancela su tarea periódica. También se
 pueden borrar desde Android o desinstalando.
 
 Las comunicaciones usan HTTPS/TLS. Se aplican minimización, permisos
@@ -239,6 +256,10 @@ analytics.
 - **Cache:** a temporary copy of public petrol-station data.
 - **Technical data:** providers may receive IP address, date, time, device type
   and request data under their own policies.
+- **Integrity verification:** Firebase App Check and Google Play Integrity
+  process app or device attestation material and temporary tokens to verify
+  that Firebase requests come from a legitimate copy of GasGet. This is used
+  only for security and abuse prevention, not for advertising or profiling.
 
 GasGet does not access contacts, SMS, phone, camera, microphone, personal
 files or the general list of installed apps, and it does not use an advertising
@@ -256,7 +277,7 @@ advertising or profiling. Permissions can be withdrawn in Android settings.
 
 GasGet may communicate with the Spanish Ministry for the Ecological Transition
 and the Demographic Challenge's public fuel-price service; Google
-Firebase/Cloud Firestore; the Android geocoding provider; OpenStreetMap
+Firebase/Cloud Firestore and Google Play Integrity; the Android geocoding provider; OpenStreetMap
 Foundation; and Google Maps when the user voluntarily opens directions.
 
 Data is not sold or disclosed for advertising, and no commercial profile is
@@ -265,9 +286,11 @@ Area using the mechanisms described in their current policies.
 
 ### 5. Retention, deletion and security
 
-Normal-search coordinates are not saved as the last search. Alerts,
+Normal-search coordinates are not saved as the last search. App Check does not
+retain attestation material, and GasGet does not keep its own history of
+temporary tokens. Alerts,
 preferences, favourites and searches remain on the device until deleted.
-**Settings > Delete all GasGet data** removes local data, cache and the alert,
+**Settings > Delete all GasGet data** removes local data, caches —including the map cache— and the alert,
 and cancels its periodic task. Data can also be cleared through Android or by
 uninstalling the app.
 
