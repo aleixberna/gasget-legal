@@ -33,7 +33,7 @@ d'aquestes condicions. Si no s'hi està d'acord, no s'ha d'utilitzar.
 Les dades de preus procedeixen del servei públic del Ministeri per a la
 Transició Ecològica i el Repte Demogràfic:
 
-- [API oficial de preus de carburants](https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/help)
+- [API oficial de preus de carburants](https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/help)
 - [Geoportal oficial de gasolineres](https://geoportalgasolineras.es/geoportal-instalaciones/Inicio)
 
 GasGet és una aplicació independent. No representa, no està afiliada ni està
@@ -114,7 +114,7 @@ suscripciones, patrocinios, afiliación ni aportaciones económicas.
 
 GasGet permite consultar y comparar información pública sobre carburantes,
 calcular distancias y obtener estimaciones. Los precios proceden de la
-[API oficial](https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/help)
+[API oficial](https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/help)
 y del [Geoportal](https://geoportalgasolineras.es/geoportal-instalaciones/Inicio)
 del Ministerio para la Transición Ecológica y el Reto Demográfico.
 
@@ -172,7 +172,7 @@ subscriptions, sponsorship, affiliate links or financial contributions.
 GasGet lets users view and compare public fuel information, calculate
 distances and obtain estimates. Prices come from the Spanish Ministry for the
 Ecological Transition and the Demographic Challenge's
-[official API](https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/help)
+[official API](https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/help)
 and [Geoportal](https://geoportalgasolineras.es/geoportal-instalaciones/Inicio).
 
 GasGet is independent and is not an official application, representative,

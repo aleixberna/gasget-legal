@@ -5,7 +5,7 @@ title: Política de privadesa de GasGet
 
 # Política de privadesa de GasGet
 
-**Versió vigent: 22 d'octubre de 2026**
+**Versió vigent: 4 de desembre de 2026**
 
 [Català](#català) · [Castellano](#castellano) · [English](#english)
 
@@ -41,7 +41,8 @@ funció corresponent:
   comprovacions periòdiques aproximadament cada tres hores, condicionades per
   la bateria i la xarxa. La ubicació no es torna a obtenir en segon pla.
 - **Preferències locals.** Idioma, tema, combustible, radi, període, favorits,
-  litres habituals, descomptes introduïts i estat del tutorial.
+  litres habituals, consum del vehicle, descomptes introduïts i estat del
+  tutorial.
 - **Memòria cau.** Es pot conservar temporalment una còpia de dades públiques
   de gasolineres per poder mostrar informació quan falla la connexió.
 - **Dades tècniques de xarxa.** Els proveïdors consultats poden rebre dades
@@ -164,7 +165,8 @@ comportamiento.
   horas, sujeto a batería y red. No se vuelve a obtener la ubicación en segundo
   plano.
 - **Preferencias locales:** idioma, tema, combustible, radio, periodo,
-  favoritos, litros, descuentos introducidos y estado del tutorial.
+  favoritos, litros, consumo del vehículo, descuentos introducidos y estado
+  del tutorial.
 - **Caché:** copia temporal de datos públicos de gasolineras.
 - **Datos técnicos:** los proveedores pueden recibir IP, fecha, hora, tipo de
   dispositivo y datos de la solicitud conforme a sus políticas.
@@ -252,7 +254,8 @@ analytics.
   subject to battery and network restrictions. Location is not obtained again
   in the background.
 - **Local preferences:** language, theme, fuel, radius, period, favourites,
-  refuelling litres, user-entered discounts and tutorial status.
+  refuelling litres, vehicle consumption, user-entered discounts and tutorial
+  status.
 - **Cache:** a temporary copy of public petrol-station data.
 - **Technical data:** providers may receive IP address, date, time, device type
   and request data under their own policies.
